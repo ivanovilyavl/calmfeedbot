@@ -1,0 +1,41 @@
+{
+    "125089405": {
+        "balance": 3900,
+        "plan_status": "active",
+        "last_charge_date": "2026-01-17",
+        "tz_offset": 3,
+        "start_bonus_given": true,
+        "referral_code": null,
+        "invited_by": null,
+        "referral_rewarded": false,
+        "internal_id": "u_4c89a75b8d",
+        "invite_code": "r_4c89a75b8d",
+        "topics": [
+            "weather",
+            "culture"
+        ],
+        "tone": "calm",
+        "mascot": "cat",
+        "send_time": "13:00",
+        "weather_city": "Саратов",
+        "balance_rub": 0
+    },
+    "1082152489": {
+        "balance": 1800,
+        "plan_status": "active",
+        "last_charge_date": "2026-01-16",
+        "tz_offset": 3,
+        "start_bonus_given": true,
+        "referral_code": null,
+        "invited_by": 125089405,
+        "referral_rewarded": true,
+        "internal_id": "u_f40cdef6c9",
+        "invite_code": "r_f40cdef6c9",
+        "topics": [
+            "culture"
+        ],
+        "tone": "serious",
+        "mascot": "dog",
+        "send_time": "11:00"
+    }
+}

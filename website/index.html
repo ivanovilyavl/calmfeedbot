@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>LumiLab — Веб-разработка и цифровые продукты</title>
+  <meta name="description" content="LumiLab — студия веб-разработки. Создаём цифровые продукты, которые решают задачи бизнеса.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <div class="container hero__inner">
+      <div class="hero__text">
+        <p class="hero__label">Веб-студия</p>
+        <h1 class="hero__headline">Мы создаём цифровые продукты, которые решают задачи бизнеса</h1>
+        <a href="#contact" class="hero__cta">Обсудить проект</a>
+      </div>
+      <div class="hero__logo">
+        <div class="hero__logo-block">
+          <svg viewBox="0 0 200 200" width="200" height="200" xmlns="http://www.w3.org/2000/svg" class="hero__logo-svg">
+            <circle cx="100" cy="100" r="80" fill="rgba(168, 213, 186, 0.3)" />
+            <circle cx="100" cy="100" r="50" fill="rgba(27, 168, 71, 0.15)" />
+            <circle cx="100" cy="100" r="24" fill="rgba(27, 168, 71, 0.25)" />
+          </svg>
+          <span class="hero__logo-text">Lumi Lab</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Portfolio Section -->
+  <section class="portfolio" id="projects">
+    <div class="container">
+      <h2 class="section-heading">Наши проекты</h2>
+      <div class="portfolio__row">
+        <article class="portfolio__card">
+          <div class="portfolio__card-content">
+            <h3 class="portfolio__card-title">CalmFeed</h3>
+            <p class="portfolio__card-desc">Telegram-бот для персонализированных новостных дайджестов с AI-аналитикой</p>
+            <a href="#" class="portfolio__card-btn">Подробнее</a>
+          </div>
+          <div class="portfolio__card-image" style="background-color: rgba(27, 168, 71, 0.12);"></div>
+        </article>
+        <article class="portfolio__card">
+          <div class="portfolio__card-content">
+            <h3 class="portfolio__card-title">Plotina</h3>
+            <p class="portfolio__card-desc">Платформа для онлайн-обучения с адаптивным контентом</p>
+            <a href="#" class="portfolio__card-btn">Подробнее</a>
+          </div>
+          <div class="portfolio__card-image" style="background-color: rgba(168, 186, 213, 0.25);"></div>
+        </article>
+        <article class="portfolio__card">
+          <div class="portfolio__card-content">
+            <h3 class="portfolio__card-title">TraumaUnit</h3>
+            <p class="portfolio__card-desc">Медицинская информационная система для экстренной помощи</p>
+            <a href="#" class="portfolio__card-btn">Подробнее</a>
+          </div>
+          <div class="portfolio__card-image" style="background-color: rgba(213, 168, 168, 0.2);"></div>
+        </article>
+        <article class="portfolio__card">
+          <div class="portfolio__card-content">
+            <h3 class="portfolio__card-title">PrimeBallet</h3>
+            <p class="portfolio__card-desc">Сайт балетной школы с системой записи и расписанием</p>
+            <a href="#" class="portfolio__card-btn">Подробнее</a>
+          </div>
+          <div class="portfolio__card-image" style="background-color: rgba(213, 196, 168, 0.25);"></div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Services Section -->
+  <section class="services" id="services">
+    <div class="container">
+      <h2 class="section-heading">Наши услуги</h2>
+      <div class="services__row">
+        <article class="services__card">
+          <h3 class="services__card-title">Веб-разработка</h3>
+          <p class="services__card-desc">Создаём современные веб-приложения на React, Next.js и Python</p>
+          <div class="services__card-image" style="background-color: rgba(27, 168, 71, 0.1);"></div>
+        </article>
+        <article class="services__card">
+          <h3 class="services__card-title">Мобильные приложения</h3>
+          <p class="services__card-desc">Разрабатываем нативные и кроссплатформенные мобильные приложения</p>
+          <div class="services__card-image" style="background-color: rgba(168, 186, 213, 0.2);"></div>
+        </article>
+        <article class="services__card">
+          <h3 class="services__card-title">AI интеграции</h3>
+          <p class="services__card-desc">Внедряем искусственный интеллект в бизнес-процессы</p>
+          <div class="services__card-image" style="background-color: rgba(213, 196, 168, 0.2);"></div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Stats Section -->
+  <section class="stats" id="about">
+    <div class="container">
+      <h2 class="section-heading">Почему выбирают нас</h2>
+      <div class="stats__grid">
+        <div class="stats__item">
+          <div class="stats__icon">
+            <svg width="32" height="32" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <rect width="32" height="32" rx="8" fill="rgba(27, 168, 71, 0.15)"/>
+              <path d="M10 22V14M16 22V10M22 22V16" stroke="#1BA847" stroke-width="2.5" stroke-linecap="round"/>
+            </svg>
+          </div>
+          <div class="stats__text">
+            <span class="stats__number">50+</span>
+            <span class="stats__label">проектов</span>
+          </div>
+        </div>
+        <div class="stats__item">
+          <div class="stats__icon">
+            <svg width="32" height="32" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <rect width="32" height="32" rx="8" fill="rgba(27, 168, 71, 0.15)"/>
+              <circle cx="16" cy="16" r="7" stroke="#1BA847" stroke-width="2.5"/>
+              <path d="M16 12V16L19 19" stroke="#1BA847" stroke-width="2.5" stroke-linecap="round"/>
+            </svg>
+          </div>
+          <div class="stats__text">
+            <span class="stats__number">4 года</span>
+            <span class="stats__label">опыта</span>
+          </div>
+        </div>
+        <div class="stats__item">
+          <div class="stats__icon">
+            <svg width="32" height="32" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <rect width="32" height="32" rx="8" fill="rgba(27, 168, 71, 0.15)"/>
+              <circle cx="16" cy="13" r="4" stroke="#1BA847" stroke-width="2.5"/>
+              <path d="M10 24C10 20.6863 12.6863 18 16 18C19.3137 18 22 20.6863 22 24" stroke="#1BA847" stroke-width="2.5" stroke-linecap="round"/>
+            </svg>
+          </div>
+          <div class="stats__text">
+            <span class="stats__number">30+</span>
+            <span class="stats__label">клиентов</span>
+          </div>
+        </div>
+        <div class="stats__item">
+          <div class="stats__icon">
+            <svg width="32" height="32" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <rect width="32" height="32" rx="8" fill="rgba(27, 168, 71, 0.15)"/>
+              <path d="M12 17L15 20L21 13" stroke="#1BA847" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </div>
+          <div class="stats__text">
+            <span class="stats__number">99%</span>
+            <span class="stats__label">довольных клиентов</span>
+          </div>
+        </div>
+        <div class="stats__item">
+          <div class="stats__icon">
+            <svg width="32" height="32" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <rect width="32" height="32" rx="8" fill="rgba(27, 168, 71, 0.15)"/>
+              <path d="M16 10V16H21" stroke="#1BA847" stroke-width="2.5" stroke-linecap="round"/>
+              <circle cx="16" cy="16" r="8" stroke="#1BA847" stroke-width="2"/>
+            </svg>
+          </div>
+          <div class="stats__text">
+            <span class="stats__number">24/7</span>
+            <span class="stats__label">поддержка</span>
+          </div>
+        </div>
+        <div class="stats__item">
+          <div class="stats__icon">
+            <svg width="32" height="32" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <rect width="32" height="32" rx="8" fill="rgba(27, 168, 71, 0.15)"/>
+              <path d="M11 16H21M16 11V21" stroke="#1BA847" stroke-width="2.5" stroke-linecap="round"/>
+            </svg>
+          </div>
+          <div class="stats__text">
+            <span class="stats__number">15+</span>
+            <span class="stats__label">технологий</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Process Section -->
+  <section class="process">
+    <div class="container">
+      <h2 class="section-heading">Как мы работаем</h2>
+      <p class="process__subtitle">Прозрачный процесс от идеи до запуска</p>
+      <div class="process__grid">
+        <div class="process__card process__card--col-left">
+          <span class="process__step-number">01</span>
+          <h3 class="process__step-title">Анализ</h3>
+          <p class="process__step-desc">Изучаем задачу, рынок и конкурентов</p>
+        </div>
+        <div class="process__card process__card--col-right">
+          <span class="process__step-number">04</span>
+          <h3 class="process__step-title">Тестирование</h3>
+          <p class="process__step-desc">Проверяем качество и стабильность</p>
+        </div>
+        <div class="process__card process__card--col-left">
+          <span class="process__step-number">02</span>
+          <h3 class="process__step-title">Дизайн</h3>
+          <p class="process__step-desc">Создаём удобный и красивый интерфейс</p>
+        </div>
+        <div class="process__card process__card--col-right">
+          <span class="process__step-number">05</span>
+          <h3 class="process__step-title">Запуск</h3>
+          <p class="process__step-desc">Выпускаем продукт и обеспечиваем поддержку</p>
+        </div>
+        <div class="process__card process__card--highlight process__card--center">
+          <span class="process__step-number">03</span>
+          <h3 class="process__step-title">Разработка</h3>
+          <p class="process__step-desc">Пишем чистый и масштабируемый код</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA Banner Section -->
+  <section class="banner">
+    <div class="container">
+      <div class="banner__image">
+        <div class="banner__content">
+          <h2 class="banner__title">Готовы начать проект?</h2>
+          <p class="banner__desc">Свяжитесь с нами и мы поможем воплотить вашу идею в жизнь</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact / Footer Section -->
+  <section class="contact" id="contact">
+    <div class="container">
+      <h2 class="contact__heading">Давайте обсудим ваш проект</h2>
+      <form class="contact__form" action="#" method="post">
+        <input type="text" class="contact__input" placeholder="Ваше имя" required>
+        <input type="text" class="contact__input" placeholder="Ваш email или Telegram" required>
+        <button type="submit" class="contact__submit">Отправить</button>
+      </form>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container">
+      <nav class="footer__links">
+        <a href="#projects" class="footer__link">Проекты</a>
+        <a href="#services" class="footer__link">Услуги</a>
+        <a href="#about" class="footer__link">О нас</a>
+        <a href="#contact" class="footer__link">Контакты</a>
+      </nav>
+      <hr class="footer__divider">
+      <div class="footer__bottom">
+        <span class="footer__logo">Lumi Lab</span>
+      </div>
+    </div>
+  </footer>
+
+</body>
+</html>
